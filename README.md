@@ -98,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/shweta-ithape/LeetCode-Practice/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/shweta-ithape/LeetCode-Practice/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/shweta-ithape/LeetCode-Practice/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
+| [3174-clear-digits](https://github.com/shweta-ithape/LeetCode-Practice/tree/master/3174-clear-digits) |
 | [3983-subsequence-after-one-replacement](https://github.com/shweta-ithape/LeetCode-Practice/tree/master/3983-subsequence-after-one-replacement) |
 ## Hash Table
 |  |
@@ -169,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2243-calculate-digit-sum-of-a-string](https://github.com/shweta-ithape/LeetCode-Practice/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/shweta-ithape/LeetCode-Practice/tree/master/2295-replace-elements-in-an-array) |
 | [2596-check-knight-tour-configuration](https://github.com/shweta-ithape/LeetCode-Practice/tree/master/2596-check-knight-tour-configuration) |
+| [3174-clear-digits](https://github.com/shweta-ithape/LeetCode-Practice/tree/master/3174-clear-digits) |
 | [3360-stone-removal-game](https://github.com/shweta-ithape/LeetCode-Practice/tree/master/3360-stone-removal-game) |
 ## Divide and Conquer
 |  |
@@ -296,6 +298,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1544-make-the-string-great](https://github.com/shweta-ithape/LeetCode-Practice/tree/master/1544-make-the-string-great) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/shweta-ithape/LeetCode-Practice/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2000-reverse-prefix-of-word](https://github.com/shweta-ithape/LeetCode-Practice/tree/master/2000-reverse-prefix-of-word) |
+| [3174-clear-digits](https://github.com/shweta-ithape/LeetCode-Practice/tree/master/3174-clear-digits) |
 ## Bracket Sequences
 |  |
 | ------- |
