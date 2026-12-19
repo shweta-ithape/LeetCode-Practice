@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0912-sort-an-array](https://github.com/shweta-ithape/LeetCode-Practice/tree/master/0912-sort-an-array) |
 | [1480-running-sum-of-1d-array](https://github.com/shweta-ithape/LeetCode-Practice/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/shweta-ithape/LeetCode-Practice/tree/master/1672-richest-customer-wealth) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/shweta-ithape/LeetCode-Practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/shweta-ithape/LeetCode-Practice/tree/master/2064-minimized-maximum-of-products-distributed-to-any-store) |
 | [2295-replace-elements-in-an-array](https://github.com/shweta-ithape/LeetCode-Practice/tree/master/2295-replace-elements-in-an-array) |
 | [2596-check-knight-tour-configuration](https://github.com/shweta-ithape/LeetCode-Practice/tree/master/2596-check-knight-tour-configuration) |
@@ -94,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/shweta-ithape/LeetCode-Practice/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1544-make-the-string-great](https://github.com/shweta-ithape/LeetCode-Practice/tree/master/1544-make-the-string-great) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/shweta-ithape/LeetCode-Practice/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/shweta-ithape/LeetCode-Practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2000-reverse-prefix-of-word](https://github.com/shweta-ithape/LeetCode-Practice/tree/master/2000-reverse-prefix-of-word) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/shweta-ithape/LeetCode-Practice/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/shweta-ithape/LeetCode-Practice/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -214,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/shweta-ithape/LeetCode-Practice/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/shweta-ithape/LeetCode-Practice/tree/master/0283-move-zeroes) |
 | [0876-middle-of-the-linked-list](https://github.com/shweta-ithape/LeetCode-Practice/tree/master/0876-middle-of-the-linked-list) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/shweta-ithape/LeetCode-Practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2000-reverse-prefix-of-word](https://github.com/shweta-ithape/LeetCode-Practice/tree/master/2000-reverse-prefix-of-word) |
 | [3983-subsequence-after-one-replacement](https://github.com/shweta-ithape/LeetCode-Practice/tree/master/3983-subsequence-after-one-replacement) |
 ## Manacher
