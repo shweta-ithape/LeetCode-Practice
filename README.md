@@ -237,6 +237,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0043-multiply-strings](https://github.com/shweta-ithape/LeetCode-Practice/tree/master/0043-multiply-strings) |
 | [0189-rotate-array](https://github.com/shweta-ithape/LeetCode-Practice/tree/master/0189-rotate-array) |
+| [0319-bulb-switcher](https://github.com/shweta-ithape/LeetCode-Practice/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/shweta-ithape/LeetCode-Practice/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0836-rectangle-overlap](https://github.com/shweta-ithape/LeetCode-Practice/tree/master/0836-rectangle-overlap) |
 | [3360-stone-removal-game](https://github.com/shweta-ithape/LeetCode-Practice/tree/master/3360-stone-removal-game) |
@@ -345,4 +346,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/shweta-ithape/LeetCode-Practice/tree/master/3411-maximum-subarray-with-equal-products) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/shweta-ithape/LeetCode-Practice/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
